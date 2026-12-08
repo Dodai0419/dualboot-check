@@ -8,7 +8,7 @@ hop showed that installing Linux next to Windows can be one click, after a long 
 
 Works with **Claude Code** and **Codex**.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![Status: prototype](https://img.shields.io/badge/status-prototype-orange.svg)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![Status: prototype](https://img.shields.io/badge/status-prototype-orange.svg) [![CI](https://github.com/Dodai0419/dualboot-check/actions/workflows/ci.yml/badge.svg)](https://github.com/Dodai0419/dualboot-check/actions/workflows/ci.yml)
 
 <img src="docs/gaming-desktop.svg" alt="dualboot-check report for a gaming desktop: ready with steps first; BitLocker on, Secure Boot on, Fast Startup on, NVIDIA graphics; Ubuntu, Mint, Fedora and others fit as they are" width="820">
 
