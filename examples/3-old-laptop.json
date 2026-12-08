@@ -1,0 +1,5 @@
+{"firmware": "Legacy", "cpu_arch": 9, "manufacturer": "Hewlett-Packard", "model": "HP Pavilion g6", "ram_gb": 3.9,
+ "secure_boot": null, "bitlocker": 0, "fast_startup": 1, "restart_pending": false, "on_battery": false, "battery_pct": 100,
+ "disk": {"style": "MBR", "bus": "SATA", "health": "Healthy", "name": "ST500LT012-1DG142"},
+ "c": {"fs": "NTFS", "health": "Healthy", "size_gb": 465.1, "free_gb": 190.3}, "shrink_gb": null,
+ "controllers": [], "gpus": [{"name": "Intel(R) HD Graphics 3000", "pnp": "PCI\\VEN_8086&DEV_0116&SUBSYS_1820103C&REV_09\\3&3"}], "admin": false}

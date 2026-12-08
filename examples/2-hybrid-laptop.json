@@ -1,0 +1,7 @@
+{"firmware": "UEFI", "cpu_arch": 9, "manufacturer": "Dell Inc.", "model": "XPS 15 9530", "ram_gb": 15.7,
+ "secure_boot": 1, "bitlocker": 1, "fast_startup": 0, "restart_pending": true, "on_battery": true, "battery_pct": 41,
+ "disk": {"style": "GPT", "bus": "RAID", "health": "Healthy", "name": "NVMe PC801 NVMe SK hynix 1TB"},
+ "c": {"fs": "NTFS", "health": "Healthy", "size_gb": 951.6, "free_gb": 212.0}, "shrink_gb": 188.4,
+ "controllers": ["Intel(R) RST VMD Controller 9A0B"],
+ "gpus": [{"name": "Intel(R) Iris(R) Xe Graphics", "pnp": "PCI\\VEN_8086&DEV_A7A0&SUBSYS_0B141028&REV_04\\3&1"},
+          {"name": "NVIDIA GeForce RTX 4060 Laptop GPU", "pnp": "PCI\\VEN_10DE&DEV_28A0&SUBSYS_0B141028&REV_A1\\4&2"}], "admin": true}

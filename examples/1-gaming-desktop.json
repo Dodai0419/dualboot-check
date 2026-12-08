@@ -1,0 +1,6 @@
+{"firmware": "UEFI", "cpu_arch": 9, "manufacturer": "Micro-Star International Co., Ltd.", "model": "MS-7D75", "ram_gb": 31.9,
+ "secure_boot": 1, "bitlocker": 1, "fast_startup": 1, "restart_pending": false, "on_battery": false, "battery_pct": null,
+ "disk": {"style": "GPT", "bus": "NVMe", "health": "Healthy", "name": "Samsung SSD 990 PRO 2TB"},
+ "c": {"fs": "NTFS", "health": "Healthy", "size_gb": 1862.4, "free_gb": 640.2}, "shrink_gb": null,
+ "controllers": ["Standard NVM Express Controller"],
+ "gpus": [{"name": "NVIDIA GeForce RTX 4070", "pnp": "PCI\\VEN_10DE&DEV_2786&SUBSYS_51701462&REV_A1\\4&1"}], "admin": false}

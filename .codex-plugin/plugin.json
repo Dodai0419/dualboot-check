@@ -1,0 +1,27 @@
+{
+  "name": "dualboot-check",
+  "version": "0.1.0",
+  "description": "Find out in two seconds whether Linux will install next to Windows on your PC, and which Linux fits it.",
+  "author": {
+    "name": "Dodai0419"
+  },
+  "repository": "https://github.com/Dodai0419/dualboot-check",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "linux",
+    "dual-boot",
+    "windows",
+    "hardware-check"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Dualboot Check",
+    "shortDescription": "Find out in two seconds whether Linux will install next to Windows on your PC, and which Linux fits it.",
+    "category": "Coding",
+    "defaultPrompt": [
+      "Will Linux install next to Windows on this PC, and which distro fits it?"
+    ]
+  }
+}

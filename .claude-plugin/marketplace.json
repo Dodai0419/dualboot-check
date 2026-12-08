@@ -1,0 +1,13 @@
+{
+  "name": "dualboot-check",
+  "owner": {
+    "name": "Dodai0419"
+  },
+  "plugins": [
+    {
+      "name": "dualboot-check",
+      "source": "./",
+      "description": "Find out in seconds whether Linux will install next to Windows on your PC. Read-only, no admin, GPU-aware."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "dualboot-check",
+  "plugins": [
+    {
+      "name": "dualboot-check",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "category": "Coding"
+    }
+  ]
+}

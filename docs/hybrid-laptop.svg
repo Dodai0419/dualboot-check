@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="851" height="784" viewBox="0 0 851 784" font-family="Consolas, Menlo, monospace" font-size="14">
+<rect width="851" height="784" rx="10" fill="#0d1117"/><rect width="851" height="32" rx="10" fill="#21262d"/><rect y="22" width="851" height="10" fill="#21262d"/>
+<circle cx="20" cy="16" r="6" fill="#ff5f56"/><circle cx="40" cy="16" r="6" fill="#ffbd2e"/><circle cx="60" cy="16" r="6" fill="#27c93f"/>
+<text x="425.5" y="21" fill="#8b949e" text-anchor="middle" font-size="13">python dualboot_check.py --facts examples/2-hybrid-laptop.json</text>
+<text x="20" y="61" fill="#c9d1d9" xml:space="preserve">dualboot-check: Dell Inc. XPS 15 9530</text>
+<text x="20" y="80" fill="#c9d1d9" xml:space="preserve"></text>
+<text x="20" y="99" fill="#7ee787" xml:space="preserve">  [ ok ] UEFI firmware</text>
+<text x="20" y="118" fill="#7ee787" xml:space="preserve">  [ ok ] Intel or AMD processor</text>
+<text x="20" y="137" fill="#7ee787" xml:space="preserve">  [ ok ] GPT disk (RAID)</text>
+<text x="20" y="156" fill="#e3b341" xml:space="preserve">  [todo] RAID or Intel RST mode</text>
+<text x="20" y="175" fill="#c9d1d9" xml:space="preserve">           Most Linux installers cannot see a drive set up this way. Switching to AHCI needs </text>
+<text x="20" y="194" fill="#c9d1d9" xml:space="preserve">           care so Windows still starts: look up the steps for this PC first.</text>
+<text x="20" y="213" fill="#7ee787" xml:space="preserve">  [ ok ] Room for Linux: about 181 GB</text>
+<text x="20" y="232" fill="#e3b341" xml:space="preserve">  [todo] BitLocker is on</text>
+<text x="20" y="251" fill="#c9d1d9" xml:space="preserve">           Changing the startup menu can make Windows ask for the recovery key. Save it first: </text>
+<text x="20" y="270" fill="#c9d1d9" xml:space="preserve">           account.microsoft.com/devices/recoverykey</text>
+<text x="20" y="289" fill="#e3b341" xml:space="preserve">  [todo] Secure Boot is on</text>
+<text x="20" y="308" fill="#c9d1d9" xml:space="preserve">           Fine for Ubuntu, Mint, Fedora and most others. Pop!_OS, CachyOS, Arch and Omarchy </text>
+<text x="20" y="327" fill="#c9d1d9" xml:space="preserve">           need it turned off in the BIOS.</text>
+<text x="20" y="346" fill="#e3b341" xml:space="preserve">  [todo] Windows is waiting to restart</text>
+<text x="20" y="365" fill="#c9d1d9" xml:space="preserve">           Restart and let the update finish before you start the installer.</text>
+<text x="20" y="384" fill="#e3b341" xml:space="preserve">  [todo] On battery (41%)</text>
+<text x="20" y="403" fill="#c9d1d9" xml:space="preserve">           Plug in the charger: losing power while the disk changes could stop Windows starting.</text>
+<text x="20" y="422" fill="#7ee787" xml:space="preserve">  [ ok ] 15.7 GB of memory</text>
+<text x="20" y="441" fill="#e3b341" xml:space="preserve">  [todo] NVIDIA graphics (hybrid laptop)</text>
+<text x="20" y="460" fill="#c9d1d9" xml:space="preserve">           Intel(R) Iris(R) Xe Graphics, NVIDIA GeForce RTX 4060 Laptop GPU. Linux works out of </text>
+<text x="20" y="479" fill="#c9d1d9" xml:space="preserve">           the box on the open driver, but games and CUDA want NVIDIA&#x27;s own driver: tick &#x27;third-</text>
+<text x="20" y="498" fill="#c9d1d9" xml:space="preserve">           party drivers&#x27; in the Ubuntu or Mint installer; with Secure Boot on, set the MOK </text>
+<text x="20" y="517" fill="#c9d1d9" xml:space="preserve">           password it asks for and confirm it at the next restart. The installer runs on the </text>
+<text x="20" y="536" fill="#c9d1d9" xml:space="preserve">           built-in graphics; the NVIDIA card is used after the driver is in.</text>
+<text x="20" y="555" fill="#c9d1d9" xml:space="preserve"></text>
+<text x="20" y="574" fill="#ffffff" xml:space="preserve">Verdict: READY, WITH STEPS FIRST</text>
+<text x="20" y="593" fill="#c9d1d9" xml:space="preserve">Fits this PC as it is: none</text>
+<text x="20" y="612" fill="#c9d1d9" xml:space="preserve">After a change: Ubuntu (switch the drive to AHCI); Linux Mint (switch the drive to AHCI); </text>
+<text x="20" y="631" fill="#c9d1d9" xml:space="preserve">Pop!_OS (turn Secure Boot off, switch the drive to AHCI); Zorin OS (switch the drive to AHCI); </text>
+<text x="20" y="650" fill="#c9d1d9" xml:space="preserve">Fedora Workstation (switch the drive to AHCI); elementary OS (switch the drive to AHCI); Debian </text>
+<text x="20" y="669" fill="#c9d1d9" xml:space="preserve">(switch the drive to AHCI); Xubuntu (switch the drive to AHCI); Lubuntu (switch the drive to </text>
+<text x="20" y="688" fill="#c9d1d9" xml:space="preserve">AHCI); CachyOS (turn Secure Boot off, switch the drive to AHCI); Arch Linux (turn Secure Boot </text>
+<text x="20" y="707" fill="#c9d1d9" xml:space="preserve">off, switch the drive to AHCI); Omarchy (turn Secure Boot off, refuses BitLocker, switch the </text>
+<text x="20" y="726" fill="#c9d1d9" xml:space="preserve">drive to AHCI)</text>
+<text x="20" y="745" fill="#c9d1d9" xml:space="preserve">Boot menu key on this PC: F12</text>
+<text x="20" y="764" fill="#c9d1d9" xml:space="preserve">Nothing was changed.</text>
+</svg>
